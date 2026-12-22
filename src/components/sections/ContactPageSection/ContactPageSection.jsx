@@ -4,7 +4,6 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import styles from './ContactPageSection.module.css';
 import chrisSrcset from '../../../assets/images/chris.png?w=480;720;960&format=webp&quality=85&as=srcset';
 import chrisImg from '../../../assets/images/chris.png?w=720&format=webp&quality=85';
-import ContactForm from '../../ContactForm/ContactForm';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -49,7 +48,26 @@ const ContactPageSection = ({
                     </p>
 
                     <div className={styles.formWrapper}>
-                        <ContactForm />
+                        <div className={styles.availabilityNotice} role="status">
+                            <h3 className={styles.noticeTitle}>We're still here to help</h3>
+                            <p className={styles.noticeText}>
+                                Our online enquiry form is temporarily unavailable. You can still book your vehicle in or speak directly with our friendly team by phone or email.
+                            </p>
+                            <div className={styles.noticeActions}>
+                                <a className={styles.noticePhoneCta} href="tel:+6439259349">
+                                    Call (03) 925 9349
+                                </a>
+                                <a className={styles.noticeEmailCta} href="mailto:mac.autoservices@hotmail.com">
+                                    Email our team
+                                </a>
+                            </div>
+                            <p className={styles.noticeEmail}>
+                                <a href="mailto:mac.autoservices@hotmail.com">mac.autoservices@hotmail.com</a>
+                            </p>
+                            <p className={styles.noticeClosing}>
+                                Thank you for your patience. We look forward to helping you with your vehicle.
+                            </p>
+                        </div>
                     </div>
                 </div>
 
