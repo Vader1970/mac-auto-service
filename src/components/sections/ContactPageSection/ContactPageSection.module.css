@@ -36,6 +36,116 @@
     margin-bottom: 40px;
 }
 
+.availabilityNotice {
+    background-color: #FFFFFF;
+    border: 1px solid #D0D0D0;
+    border-radius: 8px;
+    padding: 32px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.noticeTitle {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--color-heading-lightbg);
+    margin-bottom: 12px;
+}
+
+.noticeText,
+.noticeClosing {
+    font-size: 1.05rem;
+    line-height: 1.6;
+    color: var(--color-text-lightbg);
+}
+
+.noticeText {
+    margin-bottom: 24px;
+}
+
+.noticeActions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.noticePhoneCta,
+.noticeEmailCta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 12px 24px;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.3;
+    text-align: center;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+.noticePhoneCta {
+    background-color: var(--color-primary, #EFEB14);
+    color: #000000;
+    border: 2px solid var(--color-primary, #EFEB14);
+}
+
+.noticePhoneCta:hover {
+    background-color: #d1cc10;
+    border-color: #d1cc10;
+    color: #000000;
+}
+
+.noticeEmailCta {
+    background-color: #FFFFFF;
+    color: #313131;
+    border: 2px solid #313131;
+}
+
+.noticeEmailCta:hover {
+    background-color: #313131;
+    color: #FFFFFF;
+}
+
+.noticePhoneCta:focus,
+.noticeEmailCta:focus,
+.noticeEmail a:focus {
+    outline: 3px solid #313131;
+    outline-offset: 3px;
+}
+
+.noticePhoneCta:focus-visible,
+.noticeEmailCta:focus-visible,
+.noticeEmail a:focus-visible {
+    outline: 3px solid #313131;
+    outline-offset: 3px;
+}
+
+.noticeEmail {
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #313131;
+    margin-bottom: 20px;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+}
+
+.noticeEmail a {
+    color: #313131;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+.noticeEmail a:hover {
+    color: #000000;
+}
+
+.noticeClosing {
+    margin-bottom: 0;
+}
+
 /* Map specific styles */
 .mapSection {
     margin-top: 80px;
@@ -112,5 +222,51 @@
     .cardContainer {
         width: 100%;
         max-width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .availabilityNotice {
+        padding: 24px;
+    }
+
+    .noticeTitle {
+        font-size: 1.25rem;
+    }
+
+    .noticeText,
+    .noticeClosing {
+        font-size: 1rem;
+    }
+
+    .noticePhoneCta,
+    .noticeEmailCta {
+        flex: 1 1 220px;
+    }
+}
+
+@media (max-width: 480px) {
+    .availabilityNotice {
+        padding: 20px 16px;
+    }
+
+    .noticeActions {
+        flex-direction: column;
+    }
+
+    .noticePhoneCta,
+    .noticeEmailCta {
+        width: 100%;
+        flex: 1 1 auto;
+    }
+}
+
+@media (max-width: 375px) {
+    .availabilityNotice {
+        padding: 18px 14px;
+    }
+
+    .noticeTitle {
+        font-size: 1.15rem;
     }
 }
